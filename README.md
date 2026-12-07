@@ -2,13 +2,14 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=DDD0C8&center=true&vCenter=true&width=700&lines=Geovana+Venera;Data+Engineering;Python+%7C+SQL+%7C+IA;" alt="Typing SVG" />
 
-Software Engineering Student | Data Engineering | 
+Software Engineering Student | Data Engineering 
 
 
 <img src="https://img.shields.io/badge/Data_Engineering-FF6F00?style=flat-square&logoColor=white" />
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
 <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" />
 <img src="https://img.shields.io/badge/Cloud_Computing-6E40C9?style=flat-square&logoColor=white" />
+<img src="https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white" />
 <img src="https://img.shields.io/badge/RAG-6E6E6E?style=flat-square&logoColor=white" />
 
 
@@ -16,7 +17,7 @@ Software Engineering Student | Data Engineering |
 
 ---
 
-> **Estudante de Engenharia de Software focada em Engenharia de Dados & Cloud.** Tenho interesse em construir soluções que transformam processos manuais em fluxos automatizados, eficientes e confiáveis. Atualmente, estudo construção de pipelines de dados, integração, modelagem e arquiteturas modernas, explorando conceitos de ETL/ELT, Data Warehouse, Data Lake e Lakehouse.
+> **Estudante de Engenharia de Software focada em Engenharia de Dados & Cloud.** Adoro explorar novas formas de usar tecnologia, construir soluções e aprender coisas novas. Atualmente, estudo construção de pipelines de dados, integração, modelagem e arquiteturas modernas, explorando conceitos de ETL/ELT, Data Warehouse, Data Lake e Lakehouse. Com praticas em SQL, Python, PySpark e Databricks. Em paralelo gosto de aprender sobre RAGs, LLM e IA generativa. 
 > 
 > Estou em busca de uma oportunidade de estágio para aplicar meus conhecimentos, desenvolver projetos e evoluir tecnicamente.
 
@@ -49,7 +50,7 @@ Software Engineering Student | Data Engineering |
 
 ## 🔨 Em andamento
 
-- 📊 Carreira de **Engenharia de Dados** (Alura): Arquiteturas Modernas, SQL, Pipelines e Governança
+- 📊 Carreira de **Engenharia de Dados** (Alura): Arquiteturas Modernas (DW, Data Lake, Data Lakehouse), AWS para dados (S3 e Redshift), SQL, Pipelines e Governança.
 
 ---
 
